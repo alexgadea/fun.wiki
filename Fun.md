@@ -1,0 +1,2 @@
+FUN es la herramienta que permite desarrollar programas funcionales de acuerdo con esa concepción. El programa FUN, por lo tanto, permite escribir especificaciones de funciones, propiedades sobre las mismas, y realizar las demostraciones de los procesos de derivación y verificación. En muchas de las demostraciones es necesario utilizar pruebas de lemas (o teoremas) generales, por ello en FUN también se pueden escribir pruebas de fórmulas de lógica de primer orden. Finalmente, FUN permite ejecutar programas funcionales y ver las trazas de evaluación de esas ejecuciones.
+
