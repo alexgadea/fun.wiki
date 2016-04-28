@@ -7,7 +7,7 @@ module <name>
 <import>* 
 <decl>*
 
-<pragma> ::= {# AC <ops> #}
+<pragma> ::= {# AC : <ops> #}
 <import> ::= import <name>
 <decl>  ::= <spec> | <prop> | <fun> | <val> | <der> | <thm>
 ```
