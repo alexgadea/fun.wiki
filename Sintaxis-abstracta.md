@@ -1,7 +1,13 @@
 Un programa Fun es un módulo que contiene imports de otros módulos, seguido de declaraciones.
 
 ```
-<mod> ::= Module <name> <import>* <decl>*
+<mod> ::= 
+<pragma>*
+module <name> 
+<import>* 
+<decl>*
+
+<pragma> ::= {# AC <ops> #}
 <import> ::= import <name>
 <decl>  ::= <spec> | <prop> | <fun> | <val> | <der> | <thm>
 ```
@@ -21,4 +27,16 @@ Las declaraciones posibles son:
 ```<thm> ::= let thm <pname> ```
 
 Los casos son asociaciones de patrones con expresiones:
-```<case> ::= <ptn> → <exp>```
+```<case> ::= <ptn> → <expr>```
+
+Las expresiones son variables, constantes, análisis por casos, condicionales o aplicaciones.
+```
+<expr> ::= <var> | <const> | <case-expr> | <if-expr> | <expr>.<expr>
+
+<case-expr> ::= case <expr> of
+                 <case>*
+                end
+
+<if-expr> ::= if <expr> then <expr> else <expr>
+
+``` 
